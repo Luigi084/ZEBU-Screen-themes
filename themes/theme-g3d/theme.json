@@ -1,0 +1,9 @@
+{
+  "name": "Theme G3D",
+  "author": "Luigi084",
+  "version": 1,
+  "bg": "#2c363e",
+  "text": "#f0f2ef",
+  "accent": "#2222ff",
+  "background_image": "background.jpg"
+}
