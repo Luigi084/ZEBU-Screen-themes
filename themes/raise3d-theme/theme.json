@@ -1,0 +1,16 @@
+{
+  "name": "Raise3D Theme",
+  "author": "Luigi084",
+  "version": 1,
+  "bg": "#a7a7a7",
+  "text": "#000000",
+  "accent": "#e80004",
+  "hot": "#943b00",
+  "ok": "#21632a",
+  "warn": "#745008",
+  "err": "#ad160d",
+  "pattern": "honeycomb",
+  "pattern_relief": 67,
+  "pattern_scale": 82,
+  "background_image": "background.jpg"
+}
