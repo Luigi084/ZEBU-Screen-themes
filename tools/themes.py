@@ -28,7 +28,7 @@ ID = re.compile(r"[a-z0-9][a-z0-9-]{1,39}")
 IMAGES = ("background.png", "background.jpg")
 MAX_IMAGE, MAX_SIDE, MIN_SIDE = 1024 * 1024, 1920, 480
 KEYS = {"name", "author", "version", "bg", "surface", "raised", "line", "text", "muted", "accent", "onAccent", "hot", "ok", "warn", "err",
-        "radius", "relief", "background", "background_image"}
+        "radius", "relief", "background", "background_image", "pattern", "pattern_relief", "pattern_scale"}
 
 
 def image_info(path, theme):
@@ -90,6 +90,9 @@ def inspect(folder, tid):
         errors.append("« version » : un nombre entier, 1 pour commencer")
     if raw.get("background_image", "") != (imgs[0] if imgs else ""):
         errors.append("« background_image » doit donner le nom de l'image du dossier, et rien s'il n'y en a pas")
+    if raw.get("pattern") and not imgs:
+        # motif dessiné par ZEBU Screen 1.11 et plus ; les versions plus anciennes affichent l'image à sa place
+        errors.append("« pattern » demande aussi l'image du même motif (background.jpg), pour les versions plus anciennes")
     t, bad, warns = complete({k: v for k, v in raw.items() if k != "background_image"}, tid)
     errors += bad + warns                               # ici, un contraste insuffisant est un refus
     image, thumb = None, ""

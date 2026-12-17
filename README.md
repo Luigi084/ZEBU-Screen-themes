@@ -27,6 +27,7 @@ On the screen: **Settings > Theme > More themes**, then touch the one you like. 
 
 2. Add the other colours if you like: [list of keys](https://github.com/Luigi084/ZEBU-Screen/blob/main/docs/THEMES.md). `order`, `font` and `font_display` are not accepted here.
 3. A background picture? Put `background.jpg` or `background.png` in the folder and add `"background_image": "background.jpg"`. 1 MB at most, sides from 480 to 1920 pixels.
+   A pattern drawn by the screen itself (ZEBU Screen 1.11 and later): `"pattern"` (`gradient`, `honeycomb`, `treadplate`, `carbon3d`), with `"pattern_relief"` (0 to 100) and `"pattern_scale"` (50 to 200). It also needs the same pattern as `background.jpg`, shown by older versions: [ZEBU Theme Studio](https://github.com/Luigi084/ZEBU-Theme-Studio) makes both.
 4. Open a pull request. The check is automatic and tells you what to fix.
 
 To change a published theme, raise `version` by 1: screens will offer the update. Leave `index.json` alone, it is built automatically.
