@@ -1,0 +1,14 @@
+{
+  "name": "Prune",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#1d1220",
+  "text": "#f7eff8",
+  "accent": "#d46be0",
+  "hot": "#ff9448",
+  "ok": "#79d68a",
+  "warn": "#f5cf42",
+  "err": "#ff7168",
+  "radius": 12,
+  "relief": 5
+}

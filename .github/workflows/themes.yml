@@ -1,0 +1,29 @@
+name: Themes
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: themes-${{ github.ref }}
+jobs:
+  themes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Luigi084/ZEBU-Screen
+          path: .zebu
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends python3-pil
+      - run: /usr/bin/python3 tools/themes.py check
+      - name: Publish the catalogue
+        if: github.event_name == 'push'
+        run: |
+          /usr/bin/python3 tools/themes.py index
+          git add index.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Catalogue"
+          git push

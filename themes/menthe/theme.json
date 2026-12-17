@@ -1,0 +1,16 @@
+{
+  "name": "Menthe",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#e0ece8",
+  "surface": "#f5faf8",
+  "raised": "#ffffff",
+  "text": "#10231f",
+  "accent": "#1fa98a",
+  "hot": "#b34404",
+  "ok": "#2c7619",
+  "warn": "#765100",
+  "err": "#b3231d",
+  "radius": 18,
+  "relief": 3
+}

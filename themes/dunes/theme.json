@@ -1,0 +1,18 @@
+{
+  "name": "Dunes",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#efe0cb",
+  "surface": "#faf3e8",
+  "raised": "#fffaf2",
+  "text": "#2a1a0c",
+  "muted": "#5c4630",
+  "accent": "#d9711c",
+  "hot": "#b3231d",
+  "ok": "#3a6b14",
+  "warn": "#745000",
+  "err": "#a81f1a",
+  "radius": 16,
+  "relief": 4,
+  "background_image": "background.jpg"
+}

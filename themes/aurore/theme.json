@@ -1,0 +1,18 @@
+{
+  "name": "Aurore",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#081420",
+  "surface": "#0e2030",
+  "raised": "#213a4d",
+  "text": "#eefaf8",
+  "muted": "#b3cbd0",
+  "accent": "#43d9a4",
+  "hot": "#ff9a4d",
+  "ok": "#7fe08f",
+  "warn": "#f5cf42",
+  "err": "#ff7168",
+  "radius": 12,
+  "relief": 4,
+  "background_image": "background.jpg"
+}

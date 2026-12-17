@@ -1,0 +1,11 @@
+{
+  "name": "Graphite",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#1b1b1d",
+  "text": "#f2f2f3",
+  "accent": "#e8e8ea",
+  "hot": "#ff9a4d",
+  "radius": 14,
+  "relief": 0
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Terminal",
+  "author": "ZEBU Screen",
+  "version": 1,
+  "bg": "#05140d",
+  "text": "#c9ffe0",
+  "accent": "#2bea86",
+  "hot": "#ffb03a",
+  "ok": "#2bea86",
+  "warn": "#f5e04a",
+  "err": "#ff7168",
+  "radius": 0,
+  "relief": 2
+}
