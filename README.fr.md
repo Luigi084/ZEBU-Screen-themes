@@ -47,3 +47,7 @@ python3 tools/themes.py check
 ## Licence
 
 Les thèmes sont sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), au nom de l'auteur indiqué dans chaque `theme.json`. En proposant un thème, vous acceptez cette licence. Les outils de `tools/` sont sous GPL-3.0, comme ZEBU Screen.
+
+## Auteur
+
+Catalogue créé par [Luigi Laplace](https://github.com/Luigi084). Chaque thème reste à son auteur.

@@ -47,3 +47,7 @@ python3 tools/themes.py check
 ## License
 
 Themes are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credited to the author named in each `theme.json`. By adding a theme you accept this license. The tools in `tools/` are GPL-3.0, like ZEBU Screen.
+
+## Author
+
+Catalogue created by [Luigi Laplace](https://github.com/Luigi084). Each theme belongs to its author.
